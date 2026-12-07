@@ -4,7 +4,7 @@ buildscript {
         mavenCentral()
     }
     dependencies {
-        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.21")
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.5.0")
         constraints {
             classpath("com.google.guava:guava:33.8.0-jre") {
                 because("AGP still requests a version affected by GHSA-xxph-c9ww-hj94")
